@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- favicon -->
+    <title>⚜</title>
+    <link rel="icon" type="image/x-icon" href="fish.png">
+
+    <style>
+
+      * {
+        cursor: url("lightcursor.png"), auto;
+      }
+
+      body {
+        margin-left:0px;
+        margin-top:0px;
+        height:750px;
+        background-image: url("");
+        background-repeat:repeat-x;
+        background-attachment: fixed;
+        background-size: contain;
+      }
+
+      #block {
+        float: left;
+        overflow:auto;
+        width: 1200px;
+        height:795px;
+      }
+
+      #shelf, #shelf2 {
+        background-image: url(bookshelf.png);
+        background-size: cover;
+        position:absolute;
+        width: 800px;
+        height:780px;
+        margin-left:100px;
+      }
+
+      #shelf {
+        margin-top:20px;
+      }
+
+      #shelf2 {
+        margin-top:650px;
+      }
+
+      .topshelf, #secondshelf, #thirdshelf {
+        overflow:hidden;
+        float: left;
+        width: 800px;
+        height:250px;
+        margin-left:20px;
+      }
+
+      .topshelf {
+        margin-top:10px;
+      }
+
+      #secondshelf, #thirdshelf {
+        margin-top:-45px;
+      }
+
+      .book {
+        overflow:hidden;
+        float: left;
+        height:180px;
+        margin-left:30px;
+        margin-top:30px;
+        box-shadow: 0 0 20px 1px #3b2818;
+        transition: 0.3s;
+      }
+
+      .book:hover {
+        box-shadow: 0 0 20px 4px #fffad2;
+      }
+
+      .book img {
+        height:180px;
+      }
+
+      ::-webkit-scrollbar {
+        background:#7b12de;
+        width: 8px;
+        height: 5px;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background:#7b12de;
+      }
+
+    </style>
+  </head>
+
+  <body>
+    <div id="block">
+      <div id="shelf">
+        <div class="topshelf">
+          <div class="book" title="Go Down Moses - William Faulkner"><a href="https://en.wikipedia.org/wiki/Go_Down,_Moses_(book)" target="_blank"><img src="https://m.media-amazon.com/images/I/71r5GKZXA3L._AC_UF1000,1000_QL80_.jpg"></a></div>
+
+          <div class="book" title="The Brothers Karamazov - Fyodor Dostoevsky"><a href="https://en.wikipedia.org/wiki/The_Brothers_Karamazov" target="_blank"><img src="https://m.media-amazon.com/images/I/81Q2+mMrj0L.jpg"></a></div>
+
+          <div class="book" title="Zen and the Art of Motorcycle Maintenance - Robert M. Pirsig"><a href="https://en.wikipedia.org/wiki/Zen_and_the_Art_of_Motorcycle_Maintenance" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/en/8/85/Zen_motorcycle.jpg"></a></div>
+
+          <div class="book" title="Romeo & Juliet - William Shakespeare"><a href="https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/" target="_blank"><img src="https://d28hgpri8am2if.cloudfront.net/book_images/cvr9781451621709_9781451621709_hr.jpg"></a></div>
+
+          <div class="book" title="Franny and Zooey - J.D. Salinger"><a href="https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/" target="_blank"><img src="https://m.media-amazon.com/images/I/61oBAWnHYHL._AC_UF1000,1000_QL80_.jpg"></a></div>
+        </div>
+        <div id="secondshelf">
+          <div class="book" title="War and Peace - Leo Tolstoy"><a href="https://www.thriftbooks.com/w/war-and-peace-by-leo-tolstoy/261057/?resultid=b47e2f35-fa80-4503-8a4d-e9d4c0a0bfd1#edition=2346698&idiq=7722189" target="_blank"><img src="https://m.media-amazon.com/images/I/81Qrhyrk9tL._AC_UF1000,1000_QL80_.jpg"></a></div>
+
+          <div class="book" title="Ethics - Baruch Spinoza"><a href="https://www.gutenberg.org/files/3800/3800-h/3800-h.htm" target="_blank"><img src="https://images.thenile.io/r1000/9780872201309.jpg"></a></div>
+
+          <div class="book" title="Myths to Live By - Joseph Campbell"><a href="https://www.thriftbooks.com/w/myths-to-live-by_joseph-campbell/251149/?srsltid=AfmBOoq8SUv2F0jsAiW_Zv2ZxShq1oyEemCAt27xlF89gN-SgqGsrgp8#edition=2137542&idiq=4508004" target="_blank"><img src="https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1348222069i/821380.jpg"></a></div>
+
+          <div class="book" title="O Caledonia - Elspeth Barker"><a href="https://www.thriftbooks.com/w/o-caledonia_elspeth-barker/697029/?srsltid=AfmBOoqs64Q1xtGlr8i9-MBIr3pO-_o7Lg1XIEcsGif6JfkwJBrpdW6P#edition=64181221&idiq=56085269" target="_blank"><img src="https://m.media-amazon.com/images/I/71o5KW44etL._AC_UF1000,1000_QL80_.jpg"></a></div>
+
+          <div class="book" title="Tenth of December - George Saunders"><a href="https://archive.org/details/tenthofdecember0000saun/page/n1/mode/2up" target="_blank"><img src="x.jpg"></a></div>
+        </div>
+        <div id="thirdshelf">
+          <div class="book" title="The Adventures of Huckleberry Finn - Mark Twain"><a href="https://www.thriftbooks.com/w/huckleberry-finn_mark-twain/21049770/?srsltid=AfmBOoompUN14HAsVf9MGUH0DsgoMCaWHKnL-GkFndnkDWB5LLOd6ldC#edition=2404514&idiq=5420543" target="_blank"><img src="https://images.booksense.com/images/131/431/9781789431131.jpg"></a></div>
+
+          <div class="book" title="The Catcher in the Rye - J.D. Salinger"><a href="https://www.thriftbooks.com/w/the-catcher-in-the-rye_jd-salinger/246421/?srsltid=AfmBOor5Gvvqb2IVVZ16lHNU324xXoAooNXx53xwSBmMs0iH7DEVMPBt#edition=2362350&idiq=2850748" target="_blank"><img src="https://m.media-amazon.com/images/I/8125BDk3l9L.jpg"></a></div>
+
+          <div class="book" title="La Princesse de Clèves - Madame de La Fayette"><a href="https://en.wikipedia.org/wiki/La_Princesse_de_Cl%C3%A8ves" target="_blank"><img src="https://m.media-amazon.com/images/I/810l9d4GLvL._SL1500_.jpg"></a></div>
+
+          <div class="book" title="Frozen in Time: The Fate of the Franklin Expedition - Owen Beattie"><a href="https://www.thriftbooks.com/w/frozen-in-time-the-fate-of-the-franklin-expedition_john-geiger_owen-beattie/421369/?srsltid=AfmBOorKSFkM-p_k92EszyFF7OkAchtPntHYU_CA8Ix-HhJFdoDH1-mq#edition=3687545&idiq=4891498" target="_blank"><img src="https://m.media-amazon.com/images/I/61vV+HIc5qL._SL1076_.jpg"></a></div>
+
+          <div class="book" title="The Road Less Traveled - Dr. M. Scott Peck"><a href="https://www.simonandschuster.com/books/The-Road-Less-Traveled-Timeless-Edition/M-Scott-Peck/9780743243155" target="_blank"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1322673263i/347852.jpg"></a></div>
+        </div>
+      </div>
+      <div id="shelf2">
+        <div class="topshelf">
+          <div class="book" title="A Separate Peace - John Knowles"><a href="https://en.wikipedia.org/wiki/A_Separate_Peace" target="_blank"><img src="https://2.bp.blogspot.com/-yFny4u31mO0/VVE5ayLpVwI/AAAAAAAAAK0/CkhVew8fm30/s1600/A%2BSeparate%2BPeace.jpg"></a></div>
+
+          <div class="book" title="Hard Times - Studs Terkel"><a href="https://www.nicholasevangelos.net/__all/_1898-1950_US/_New-Deal_Books-Arts/Big-ND-Histories/Terkel_1971_Hard-Times_2011ed.pdf" target="_blank"><img src="https://m.media-amazon.com/images/I/61FxTdwLLyL._SL1152_.jpg"></a></div>
+
+          <div class="book" title="Nebraska: Stories - Ron Hansen"><a href="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388332786i/323866.jpg" target="_blank"><img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388332786i/323866.jpg"></a></div>
+
+          <div class="book" title="Blood and Guts in High School - Kathy Acker"><a href="https://upload.wikimedia.org/wikipedia/en/3/3b/Blood_and_Guts_in_High_School_%28Acker_novel%29.jpg" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Blood_and_Guts_in_High_School_%28Acker_novel%29.jpg"></a></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
