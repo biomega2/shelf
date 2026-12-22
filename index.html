@@ -14,16 +14,17 @@
         cursor: url("cursor.gif"), auto;
       }
 
-      body {
-        margin-left:0px;
-        margin-top:0px;
-        height:750px;
-        background-image: url("mt.png");
-        background-position: calc(50vw + 450px - 65vh) top;
-        background-repeat:repeat-x;
-        background-attachment: fixed;
-        background-size: contain;
-      }
+   body {
+      margin-left:0px;
+      margin-top:0px;
+      min-height:100vh;
+      height:auto;
+      background-image: url("mt.png");
+      background-position: calc(50vw + 450px - 65vh) top;
+      background-repeat:repeat-x;
+      background-attachment: fixed;
+      background-size: contain;
+}
 
       #block {
         float: left;
@@ -93,6 +94,12 @@
         background:#7b12de;
       }
 
+      @media screen and (max-width: 768px) {
+  body {
+    min-height: 100dvh;
+  }
+}
+      
     </style>
   </head>
 
