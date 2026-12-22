@@ -34,17 +34,13 @@
 
       #shelf, #shelf2 {
         background-image: url(bookshelf.png);
-        background-size: cover;
+        background-repeat:no-repeat;
+        background-size: 100% 100%;
         position:absolute;
         width: 800px;
         height:780px;
         margin-left:100px;
       }
-
-      #shelf, #shelf2 {
-  background-repeat:no-repeat;
-  background-size: 100% 100%;
-}
 
       #shelf {
         margin-top:20px;
@@ -98,6 +94,23 @@
         background:#7b12de;
       }
 
+            @media (orientation: portrait) {
+        body {
+          background-image: none;
+        }
+
+        body::before {
+          content: "";
+          position:fixed;
+          top:0;
+          left:0;
+          width:100%;
+          height:100lvh;
+          z-index:-1;
+          background: url("mt.png") center top / cover no-repeat;
+        }
+      }
+      
     </style>
   </head>
 
