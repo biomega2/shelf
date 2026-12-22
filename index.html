@@ -14,17 +14,16 @@
         cursor: url("cursor.gif"), auto;
       }
 
-   body {
-      margin-left:0px;
-      margin-top:0px;
-      min-height:100vh;
-      height:auto;
-      background-image: url("mt.png");
-      background-position: calc(50vw + 450px - 65vh) top;
-      background-repeat:repeat-x;
-      background-attachment: fixed;
-      background-size: contain;
-}
+      body {
+        margin-left:0px;
+        margin-top:0px;
+        height:750px;
+        background-image: url("mt.png");
+        background-position: calc(50vw + 450px - 65vh) top;
+        background-repeat:repeat-x;
+        background-attachment: fixed;
+        background-size: contain;
+      }
 
       #block {
         float: left;
@@ -35,12 +34,18 @@
 
       #shelf, #shelf2 {
         background-image: url(bookshelf.png);
+        background-position: calc(50vw + 450px - 65vh) top;
         background-size: cover;
         position:absolute;
         width: 800px;
         height:780px;
         margin-left:100px;
       }
+
+      #shelf, #shelf2 {
+  background-repeat:no-repeat;
+  background-size: 100% 100%;
+}
 
       #shelf {
         margin-top:20px;
@@ -94,16 +99,6 @@
         background:#7b12de;
       }
 
-@media screen and (max-width: 768px) {
-  #block {
-    height: 100dvh;
-  }
-
-  #shelf, #shelf2 {
-    height: 100dvh;
-  }
-}
-      
     </style>
   </head>
 
